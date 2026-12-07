@@ -20,16 +20,16 @@ Put a Google Maps API key in [`www/index.html`](www/index.html) line 7, from a G
 
 ## Apoya este proyecto
 
-**Nota.** Los enlaces de alojamiento de abajo son enlaces de afiliado: si te registras con ellos, el autor recibe una comisión sin coste extra para ti.
+Algunos enlaces de abajo son enlaces de referido: usarlos apoya este proyecto sin coste extra para ti.
 
-- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): 20 % de descuento en tu primer plan.
-- [Railway](https://railway.com?referralCode=QfZlHJ): 20 $ de crédito inicial.
+- [Hostinger VPS](https://www.hostinger.com/vps-hosting?REFERRALCODE=ZETQINFOOMAB): hasta un 20 % de descuento en tu primer plan de 12 meses o más, para un VPS donde servir la aplicación.
+- [Railway](https://railway.com?referralCode=QfZlHJ): 20 $ de crédito al pasar a un plan de pago, para servir la aplicación sin mantener un servidor.
 
-Todas las ofertas de afiliado y las formas de apoyar a GeiserX están en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
+Todas las ofertas y las formas de apoyar a GeiserX están en [geiserx.github.io/referrals](https://geiserx.github.io/referrals/).
 
-[CashPilot](https://github.com/GeiserX/CashPilot) es un panel autoalojado que ejecuta aplicaciones de ingresos pasivos en el hardware que ya tienes. Lo que gana depende de tu país, tu proveedor de internet y tu hardware. Sus enlaces de registro son enlaces de referido que también apoyan estos proyectos.
+[CashPilot](https://github.com/GeiserX/CashPilot) es un panel autoalojado que ejecuta aplicaciones de ingresos pasivos en el hardware que ya tienes. Lo que gana depende de tu país, tu proveedor de internet y tu hardware.
 
-Una estrella en GitHub ayuda a que otras personas encuentren el proyecto. También puedes apoyar el trabajo en [GitHub Sponsors](https://github.com/sponsors/geiserx), [Patreon](https://www.patreon.com/geiser) o [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
+Una estrella en GitHub ayuda a que otras personas encuentren el proyecto. También puedes apoyar el trabajo en [GitHub Sponsors](https://github.com/sponsors/geiserx) o [Buy Me a Coffee](https://www.buymeacoffee.com/geiser).
 
 ## License
 
